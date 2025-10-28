@@ -20,7 +20,7 @@ import com.google.genai.types.GenerateContentResponse;
 public class MainActivity extends AppCompatActivity {
     private static final String TAG = "GeminiDemo";
     private static final String SYSTEM_INSTRUCTION =
-            "ענה בעברית, באופן ענייני וקצר. אם יש קוד, השתמש בבלוקי קוד.";// תג לסינון ב‑Logcat
+            "Answer in Hebrew, matter-of-factly and briefly. If there is code, use code blocks.";// תג לסינון ב‑Logcat
 
     private EditText editPrompt;
     private Button btnSend;
@@ -123,7 +123,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void sendToGemini() {
-        String prompt = editPrompt.getText().toString().trim();
+        String prompt =  "Reply using a witty comment that a blackjack dealer would say as if you were said dealer.";
         if (prompt.isEmpty()) {
             editPrompt.setError("הקלידו שאלה");
             return;
